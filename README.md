@@ -50,7 +50,6 @@ The test score is lower than the validation score. Likely reasons: small sample 
 
 ```bash
 pip install -r requirements.txt
-python veri_uret_iliskili.py     # generates the dataset
 python churn_model.py            # trains and evaluates the models
 ```
 
