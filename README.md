@@ -155,4 +155,4 @@ The program displays:
 
 ## Project Goal
 
-The main goal of this project is to compare K-Nearest Neighbors and Decision Tree classification algorithms, investigate the effects of different hyperparameter optimizati
+The main goal of this project is to compare K-Nearest Neighbors and Decision Tree classification algorithms, investigate the effects of different hyperparameter optimization methods, and evaluate their performance in predicting customer churn.
